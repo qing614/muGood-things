@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Frontend builds
+dist/
+dist-ssr/
+dist-agent-check/
+
+# Java/Maven builds
+target/
+*.class
+*.jar
+*.war
+
+# Runtime files
+uploads/
+logs/
+*.log
+
+# Verification builds
+.verify/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Nested repository metadata backup, if this project is flattened into one repo
+.git-mugood-user-backup/
